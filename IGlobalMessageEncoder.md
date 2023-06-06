@@ -1,6 +1,6 @@
 ## Contents
-- [Encode(message)](#KubeMQ-Contract-Interfaces-IGlobalMessageEncoder-0 'KubeMQ.Contract.Interfaces.IGlobalMessageEncoder.Encode(message)')
-- [Decode(stream)](#KubeMQ-Contract-Interfaces-IGlobalMessageEncoder-1 'KubeMQ.Contract.Interfaces.IGlobalMessageEncoder.Decode(stream)')
+- [Encode``1(message)](#KubeMQ-Contract-Interfaces-IGlobalMessageEncoder-0 'KubeMQ.Contract.Interfaces.IGlobalMessageEncoder.Encode``1(message)')
+- [Decode``1(stream)](#KubeMQ-Contract-Interfaces-IGlobalMessageEncoder-1 'KubeMQ.Contract.Interfaces.IGlobalMessageEncoder.Decode``1(stream)')
 
 <a name="KubeMQ-Contract-Interfaces-IGlobalMessageEncoder-"></a>
 ## IGlobalMessageEncoder `type`

@@ -1,13 +1,13 @@
 ## Contents
-- [Decrypt(stream,headers)](#KubeMQ-Contract-Interfaces-IMessageEncryptor`1-0 'KubeMQ.Contract.Interfaces.IMessageEncryptor`1.Decrypt(stream,headers)')
-- [Encrypt(data,headers,)](#KubeMQ-Contract-Interfaces-IMessageEncryptor`1-1 'KubeMQ.Contract.Interfaces.IMessageEncryptor`1.Encrypt(data,headers,)')
+- [Decrypt(stream,headers)](#KubeMQ-Contract-Interfaces-Messages-IMessageEncryptor`1-0 'KubeMQ.Contract.Interfaces.Messages.IMessageEncryptor`1.Decrypt(stream,headers)')
+- [Encrypt(data,headers,)](#KubeMQ-Contract-Interfaces-Messages-IMessageEncryptor`1-1 'KubeMQ.Contract.Interfaces.Messages.IMessageEncryptor`1.Encrypt(data,headers,)')
 
-<a name="KubeMQ-Contract-Interfaces-IMessageEncryptor`1-"></a>
+<a name="KubeMQ-Contract-Interfaces-Messages-IMessageEncryptor`1-"></a>
 ## IMessageEncryptor`1 `type`
 
 ##### Namespace
 
-KubeMQ.Contract.Interfaces
+KubeMQ.Contract.Interfaces.Messages
 
 ##### Summary
 
@@ -22,7 +22,7 @@ Used to define a specific message encryptor for the type T.
 |  | ---- |  |
 
 
-<a name="KubeMQ-Contract-Interfaces-IMessageEncryptor`1-0"></a>
+<a name="KubeMQ-Contract-Interfaces-Messages-IMessageEncryptor`1-0"></a>
 ### Decrypt(stream,headers) `method`
 
 ##### Summary
@@ -34,10 +34,10 @@ Called to Decrypt the byte stream provided by the KubeMQ message
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | stream | [T:System.IO.Stream](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.Stream 'T:System.IO.Stream') | The byte stream from the message body |
-| headers | [T:KubeMQ.Contract.Interfaces.IMessageHeader](#KubeMQ-Contract-Interfaces-IMessageHeader- 'T:KubeMQ.Contract.Interfaces.IMessageHeader') | The headers from the message |
+| headers | [T:KubeMQ.Contract.Interfaces.Messages.IMessageHeader](#KubeMQ-Contract-Interfaces-Messages-IMessageHeader- 'T:KubeMQ.Contract.Interfaces.Messages.IMessageHeader') | The headers from the message |
 
 
-<a name="KubeMQ-Contract-Interfaces-IMessageEncryptor`1-1"></a>
+<a name="KubeMQ-Contract-Interfaces-Messages-IMessageEncryptor`1-1"></a>
 ### Encrypt(data,headers,) `method`
 
 ##### Summary

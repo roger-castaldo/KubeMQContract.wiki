@@ -18,3 +18,4 @@ The return results for a batch queue request.
 ##### Summary
 
 The individual list of Results for each message queued in the batch request.
+

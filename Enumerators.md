@@ -10,6 +10,7 @@
   - [Command](#KubeMQ-Contract-RPCType-0 'KubeMQ.Contract.RPCType.Command')
   - [Query](#KubeMQ-Contract-RPCType-1 'KubeMQ.Contract.RPCType.Query')
 
+
 <a name="KubeMQ-Contract-MessageReadStyle-"></a>
 ## MessageReadStyle `type`
 

@@ -14,6 +14,7 @@
 - [StoredMessage](#KubeMQ-Contract-Attributes-StoredMessage- 'KubeMQ.Contract.Attributes.StoredMessage')
   - [#ctor(style)](#KubeMQ-Contract-Attributes-StoredMessage-0 'KubeMQ.Contract.Attributes.StoredMessage.#ctor(style)')
 
+
 <a name="KubeMQ-Contract-Attributes-MessageChannel-"></a>
 ## MessageChannel `type`
 
@@ -204,5 +205,3 @@ Use this attribute to specify Event Storage
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | style | [T:KubeMQ.Contract.MessageReadStyle](#KubeMQ-Contract-MessageReadStyle- 'T:KubeMQ.Contract.MessageReadStyle') | The desired Read Style to use when using a listener |
-
-

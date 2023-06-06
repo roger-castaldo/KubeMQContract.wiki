@@ -11,8 +11,10 @@
   - [Logger](#KubeMQ-Contract-ConnectionOptions-8 'KubeMQ.Contract.ConnectionOptions.Logger')
   - [EstablishConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-9 'KubeMQ.Contract.ConnectionOptions.EstablishConnection(globalMessageEncoder,globalMessageEncryptor)')
   - [EstablishPubSubConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-10 'KubeMQ.Contract.ConnectionOptions.EstablishPubSubConnection(globalMessageEncoder,globalMessageEncryptor)')
-  - [EstablishRPCConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-11 'KubeMQ.Contract.ConnectionOptions.EstablishRPCConnection(globalMessageEncoder,globalMessageEncryptor)')
-  - [EstablishQueueConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-12 'KubeMQ.Contract.ConnectionOptions.EstablishQueueConnection(globalMessageEncoder,globalMessageEncryptor)')
+  - [EstablishPubSubStreamConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-11 'KubeMQ.Contract.ConnectionOptions.EstablishPubSubStreamConnection(globalMessageEncoder,globalMessageEncryptor)')
+  - [EstablishRPCConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-12 'KubeMQ.Contract.ConnectionOptions.EstablishRPCConnection(globalMessageEncoder,globalMessageEncryptor)')
+  - [EstablishQueueConnection(globalMessageEncoder,globalMessageEncryptor)](#KubeMQ-Contract-ConnectionOptions-13 'KubeMQ.Contract.ConnectionOptions.EstablishQueueConnection(globalMessageEncoder,globalMessageEncryptor)')
+
 
 <a name="KubeMQ-Contract-ConnectionOptions-"></a>
 ## ConnectionOptions `type`
@@ -127,6 +129,23 @@ Called to use the Current Options to establish a Pub/Sub connection to the KubeM
 
 
 <a name="KubeMQ-Contract-ConnectionOptions-11"></a>
+### EstablishPubSubStreamConnection(globalMessageEncoder,globalMessageEncryptor) `method`
+
+##### Summary
+
+Called to use the Current Options to establish a Pub/Sub Stream connection to the KubeMQ server.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| globalMessageEncoder | [T:KubeMQ.Contract.Interfaces.IGlobalMessageEncoder](#KubeMQ-Contract-Interfaces-IGlobalMessageEncoder- 'T:KubeMQ.Contract.Interfaces.IGlobalMessageEncoder') | If desired, an encoder can be specified here and will be used to encode message bodies as the default.  
+            A type specific encoder can be specified to override this for that particular type of message. |
+| globalMessageEncryptor | [T:KubeMQ.Contract.Interfaces.IGlobalMessageEncryptor](#KubeMQ-Contract-Interfaces-IGlobalMessageEncryptor- 'T:KubeMQ.Contract.Interfaces.IGlobalMessageEncryptor') | If desired, an encryptor can be specified here and will be used to secure the message bodies as the default.  
+            A type specific encryptor can be specified to override this for that particular type of message. |
+
+
+<a name="KubeMQ-Contract-ConnectionOptions-12"></a>
 ### EstablishRPCConnection(globalMessageEncoder,globalMessageEncryptor) `method`
 
 ##### Summary
@@ -143,7 +162,7 @@ Called to use the Current Options to establish a RPC connection to the KubeMQ se
             A type specific encryptor can be specified to override this for that particular type of message. |
 
 
-<a name="KubeMQ-Contract-ConnectionOptions-12"></a>
+<a name="KubeMQ-Contract-ConnectionOptions-13"></a>
 ### EstablishQueueConnection(globalMessageEncoder,globalMessageEncryptor) `method`
 
 ##### Summary
@@ -158,3 +177,4 @@ Called to use the Current Options to establish a Queue connection to the KubeMQ 
             A type specific encoder can be specified to override this for that particular type of message. |
 | globalMessageEncryptor | [T:KubeMQ.Contract.Interfaces.IGlobalMessageEncryptor](#KubeMQ-Contract-Interfaces-IGlobalMessageEncryptor- 'T:KubeMQ.Contract.Interfaces.IGlobalMessageEncryptor') | If desired, an encryptor can be specified here and will be used to secure the message bodies as the default.  
             A type specific encryptor can be specified to override this for that particular type of message. |
+

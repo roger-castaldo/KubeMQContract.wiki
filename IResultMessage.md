@@ -6,7 +6,7 @@
 
 ##### Namespace
 
-KubeMQ.Contract.Interfaces
+KubeMQ.Contract.Interfaces.Messages
 
 ##### Summary
 
