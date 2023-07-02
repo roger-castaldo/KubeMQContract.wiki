@@ -9,8 +9,6 @@
   - [#ctor(value)](#KubeMQ-Contract-Attributes-MessageResponseTimeout-0 'KubeMQ.Contract.Attributes.MessageResponseTimeout.#ctor(value)')
 - [MessageVersion](#KubeMQ-Contract-Attributes-MessageVersion- 'KubeMQ.Contract.Attributes.MessageVersion')
   - [#ctor(version)](#KubeMQ-Contract-Attributes-MessageVersion-0 'KubeMQ.Contract.Attributes.MessageVersion.#ctor(version)')
-- [RPCCommandType](#KubeMQ-Contract-Attributes-RPCCommandType- 'KubeMQ.Contract.Attributes.RPCCommandType')
-  - [#ctor(type)](#KubeMQ-Contract-Attributes-RPCCommandType-0 'KubeMQ.Contract.Attributes.RPCCommandType.#ctor(type)')
 - [StoredMessage](#KubeMQ-Contract-Attributes-StoredMessage- 'KubeMQ.Contract.Attributes.StoredMessage')
   - [#ctor(style)](#KubeMQ-Contract-Attributes-StoredMessage-0 'KubeMQ.Contract.Attributes.StoredMessage.#ctor(style)')
 
@@ -153,33 +151,6 @@ Used to tag the version number of a specific message class.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | version | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | The version number to tag this message class during transmission |
-
-
-<a name="KubeMQ-Contract-Attributes-RPCCommandType-"></a>
-## RPCCommandType `type`
-
-##### Namespace
-
-KubeMQ.Contract.Attributes
-
-##### Summary
-
-Use this attribute to specify which type of RPC call is being made with this message.
-            The value can be overridden at the RPC call, but there must be an RPCType specified.
-
-<a name="KubeMQ-Contract-Attributes-RPCCommandType-0"></a>
-### #ctor(type) `constructor`
-
-##### Summary
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [T:KubeMQ.Contract.RPCType](#KubeMQ-Contract-RPCType- 'T:KubeMQ.Contract.RPCType') | The type of RPC call that this class represents |
-
 
 <a name="KubeMQ-Contract-Attributes-StoredMessage-"></a>
 ## StoredMessage `type`

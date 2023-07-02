@@ -6,10 +6,6 @@
   - [StartAtSequence](#KubeMQ-Contract-MessageReadStyle-3 'KubeMQ.Contract.MessageReadStyle.StartAtSequence')
   - [StartAtTime](#KubeMQ-Contract-MessageReadStyle-4 'KubeMQ.Contract.MessageReadStyle.StartAtTime')
   - [StartAtTimeDelta](#KubeMQ-Contract-MessageReadStyle-5 'KubeMQ.Contract.MessageReadStyle.StartAtTimeDelta')
-- [RPCType](#KubeMQ-Contract-RPCType- 'KubeMQ.Contract.RPCType')
-  - [Command](#KubeMQ-Contract-RPCType-0 'KubeMQ.Contract.RPCType.Command')
-  - [Query](#KubeMQ-Contract-RPCType-1 'KubeMQ.Contract.RPCType.Query')
-
 
 <a name="KubeMQ-Contract-MessageReadStyle-"></a>
 ## MessageReadStyle `type`
@@ -63,30 +59,3 @@ Start at time X (this value is specified when creating the listener)
 ##### Summary
 
 Start at Time Delte X (this value is specified when creating the listener)
-
-<a name="KubeMQ-Contract-RPCType-"></a>
-## RPCType `type`
-
-##### Namespace
-
-KubeMQ.Contract
-
-##### Summary
-
-Specifies the RPC style to use.  This style must match on both the transmitter and the 
-            responder.
-
-<a name="KubeMQ-Contract-RPCType-0"></a>
-### Command `constants`
-
-##### Summary
-
-Use the Command Style
-
-<a name="KubeMQ-Contract-RPCType-1"></a>
-### Query `constants`
-
-##### Summary
-
-Use a Query Style
-
