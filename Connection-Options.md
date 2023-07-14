@@ -93,7 +93,8 @@ The maximum body size in bytes configured on the KubeMQ server, default is 4096.
 
 ##### Summary
 
-The ILogger instance to use for logging against any connections produced by these options.
+The ILoggerProvider instance to use for logging against any connections produced by these options.
+
 
 <a name="KubeMQ-Contract-ConnectionOptions-9"></a>
 ### EstablishConnection(globalMessageEncoder,globalMessageEncryptor) `method`

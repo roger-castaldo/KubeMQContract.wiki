@@ -81,7 +81,7 @@ Called to Send a Message in a Pub/Sub style
 
 
 <a name="KubeMQ-Contract-Interfaces-Connections-IPubSubConnection-1"></a>
-### Subscribe``1(messageRecieved,errorRecieved,channel,group,storageOffset,messageReadStyle,cancellationToken) `method`
+### Subscribe``1(messageRecieved,errorRecieved,channel,group,storageOffset,messageReadStyle,cancellationToken,) `method`
 
 ##### Summary
 
@@ -91,13 +91,14 @@ Called to create a subscription to a Pub/Sub style Event channel
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| messageRecieved | [T:System.Action{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}} 'T:System.Action{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}}') | The callback to be called when a message is recieved |
-| errorRecieved | [T:System.Action{System.Exception}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action{System.Exception} 'T:System.Action{System.Exception}') | The callback to be called if an error is recieved |
-| channel | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | The name of the channel to transmit into.  If this is not specified here, a MessageChannel attribute is expected on T |
+| messageRecieved | [T:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0} 'T:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}') | The callback to be called when a message is recieved |
+| errorRecieved | [T:System.Threading.Tasks.Task}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.Task} 'T:System.Threading.Tasks.Task}') | The callback to be called if an error is recieved |
+| channel | [T:System.Action{System.Exception}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action{System.Exception} 'T:System.Action{System.Exception}') | The name of the channel to transmit into.  If this is not specified here, a MessageChannel attribute is expected on T |
 | group | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | The name of a group to be subscribed as, this is used if there is more than one instance of a listener (multiple pods).  The messages will be round robined inside each group. |
-| storageOffset | [T:System.Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'T:System.Int64') | A supplied value if there is a messageReadStyle specified that requires an X number |
-| messageReadStyle | [T:System.Nullable{KubeMQ.Contract.MessageReadStyle}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Nullable{KubeMQ.Contract.MessageReadStyle} 'T:System.Nullable{KubeMQ.Contract.MessageReadStyle}') | A specific read style, will override the StoredMessage property, if the Channel being subscribed to has storage. |
-| cancellationToken | [T:System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'T:System.Threading.CancellationToken') | A cancellation token used to stop the subscription |
+| storageOffset | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | A supplied value if there is a messageReadStyle specified that requires an X number |
+| messageReadStyle | [T:System.Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'T:System.Int64') | A specific read style, will override the StoredMessage property, if the Channel being subscribed to has storage. |
+| cancellationToken | [T:System.Nullable{KubeMQ.Contract.MessageReadStyle}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Nullable{KubeMQ.Contract.MessageReadStyle} 'T:System.Nullable{KubeMQ.Contract.MessageReadStyle}') | A cancellation token used to stop the subscription |
+|  | [T:System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'T:System.Threading.CancellationToken') |  |
 
 
 <a name="KubeMQ-Contract-Interfaces-Connections-IPubSubStreamConnection-"></a>
@@ -256,7 +257,7 @@ Called to create a subscription to a RPC style Event channel
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | processMessage | [T:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0} 'T:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}') | The callback to be called when a message is recieved and a response is needed |
-| errorRecieved | [T:KubeMQ.Contract.TaggedResponse{System.Boolean}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:KubeMQ.Contract.TaggedResponse{System.Boolean}} 'T:KubeMQ.Contract.TaggedResponse{System.Boolean}}') | The callback to be called if an error is recieved |
+| errorRecieved | [T:System.Threading.Tasks.Task{KubeMQ.Contract.TaggedResponse{System.Boolean}}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.Task{KubeMQ.Contract.TaggedResponse{System.Boolean}}} 'T:System.Threading.Tasks.Task{KubeMQ.Contract.TaggedResponse{System.Boolean}}}') | The callback to be called if an error is recieved |
 | channel | [T:System.Action{System.Exception}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action{System.Exception} 'T:System.Action{System.Exception}') | The name of the channel to transmit into.  If this is not specified here, a MessageChannel attribute is expected on T |
 | group | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | The name of a group to be subscribed as, this is used if there is more than one instance of a listener (multiple pods).  The messages will be round robined inside each group. |
 | cancellationToken | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | A cancellation token used to stop the subscription |
@@ -305,7 +306,7 @@ Called to create a subscription to a RPC style Event channel
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | processMessage | [T:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0} 'T:System.Func{KubeMQ.Contract.Interfaces.Messages.IMessage{``0}') | The callback to be called when a message is recieved and a response is needed |
-| errorRecieved | [T:KubeMQ.Contract.TaggedResponse{``1}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:KubeMQ.Contract.TaggedResponse{``1}} 'T:KubeMQ.Contract.TaggedResponse{``1}}') | The callback to be called if an error is recieved |
+| errorRecieved | [T:System.Threading.Tasks.Task{KubeMQ.Contract.TaggedResponse{``1}}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.Task{KubeMQ.Contract.TaggedResponse{``1}}} 'T:System.Threading.Tasks.Task{KubeMQ.Contract.TaggedResponse{``1}}}') | The callback to be called if an error is recieved |
 | channel | [T:System.Action{System.Exception}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action{System.Exception} 'T:System.Action{System.Exception}') | The name of the channel to transmit into.  If this is not specified here, a MessageChannel attribute is expected on T |
 | group | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | The name of a group to be subscribed as, this is used if there is more than one instance of a listener (multiple pods).  The messages will be round robined inside each group. |
 | cancellationToken | [T:System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'T:System.String') | A cancellation token used to stop the subscription |
